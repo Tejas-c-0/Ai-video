@@ -1,6 +1,6 @@
 # ASTRA · AI animation studio
 
-ASTRA aims to turn a short script into an editable animated sequence with consistent original characters, readable action, directed voices and synchronized sound. A creator should be able to replace one performance or one shot without regenerating the whole film.
+ASTRA is a planned website where a user enters a one-line idea, chooses a style and length, and receives an original anime action video with sound. A creator should be able to replace one performance or one shot without regenerating the whole film.
 
 **Current stage — research and offline tools.** The first milestone is a five-second two-person parry on a stormy bridge. Both fighters must keep their weapons, make contact once and recover on the correct sides. The still below is the starting image. No trained adapter, generated benchmark video, voice model or hosted service is included.
 
@@ -8,6 +8,7 @@ ASTRA aims to turn a short script into an editable animated sequence with consis
 
 ## Start here
 
+- [Generate an offline storyboard fixture](storyboard/README.md) and validate 10–30 second timelines.
 - [Compare hosted models and record actual costs](docs/providers.md) with the offline planner. Start with H3 and Wan 3.0 after approval.
 - [Study the two samples and four voice cues](docs/research.md) for observations, unknowns and production choices.
 - [Run the model comparison](lab/START.md) for prompts, hardware and scoring.
