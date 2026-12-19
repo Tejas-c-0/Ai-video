@@ -1,5 +1,7 @@
 # Astra Motion Lab • Storm Bridge
 
+See [assembly handoffs](ASSEMBLY.md) for experimental HyperFrames and internal Hypit projects, Rea-Video cut checks and the local FFmpeg timing control.
+
 For the proposed hosted pilot, follow [provider plans and review imports](../docs/providers.md). The commands below cover the separate GPU and manual baselines.
 This is a benchmark kit. No video model, generated take or API key is bundled. The original still is the common first frame. The WhatsApp clip informed the timing targets and is excluded from training and distribution.
 
