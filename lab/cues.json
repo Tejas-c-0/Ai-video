@@ -1,0 +1,13 @@
+{
+  "shot": "clash",
+  "fps": 24,
+  "frames": 120,
+  "cues": [
+    {"track":"ambience","start":0,"end":120,"file":"rain.wav","gain":0.20},
+    {"track":"voice","start":24,"end":42,"file":"call.wav","gain":0.85,"text":"今だ。","direction":"Now! Short, urgent, close. Original adult voice."},
+    {"track":"foley","start":43,"end":52,"file":"step.wav","gain":0.45},
+    {"track":"fx","start":49,"end":60,"file":"swing.wav","gain":0.38},
+    {"track":"fx","start":60,"end":85,"file":"contact.wav","gain":0.70},
+    {"track":"foley","start":84,"end":112,"file":"slide.wav","gain":0.40}
+  ]
+}
