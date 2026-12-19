@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 .env
 .env.*
+!.env.example
 *.safetensors
 *.pth
 *.ckpt
@@ -19,4 +20,11 @@ weights/
 clips/
 runs/
 *.inputs/
+web/data/
+web/runs/
+web/outputs/
+web/frontend/node_modules/
+web/frontend/dist/
+*.db
+*.sqlite3
 .DS_Store
