@@ -1,10 +1,12 @@
 # Astra Motion Lab • Storm Bridge
+
+For the proposed hosted pilot, follow [provider plans and review imports](../docs/providers.md). The commands below cover the separate GPU and manual baselines.
 This is a benchmark kit. No video model, generated take or API key is bundled. The original still is the common first frame. The WhatsApp clip informed the timing targets and is excluded from training and distribution.
 
 ## Start small
 Open Review.html in a desktop browser. Expand Test prompts and scoring guide. Start with clash. The two panels show identical stills until you load videos. Aim for one continuous shot around five seconds long. A fast cut, sparks or motion blur can hide broken movement. Check the moment immediately before, during and after contact.
 
-1. Generate the same shot in two engines using bridge.png and the exact prompt. Start with Index-AniSora V3.2 and Wan 2.2. If access is available, compare against Seedance 2.0. Use the original still only. Record any automatic prompt rewriting. No reference video is needed.
+1. Generate the same shot in two engines using bridge.png and the exact prompt. For the baseline round start with Index-AniSora V3.2 and Wan 2.2. If access is available, compare against Seedance 2.0. Use the original still only. Record any automatic prompt rewriting. No reference video is needed.
 2. Load MP4 files in A and B. Review at full speed and quarter speed. The ± buttons move 1/24 second, independent of the source frame rate. Playback synchronization is approximate. Rate all six items and record actual generation time, price, hardware and seed in notes. Export before changing tests. Keep files local.
 3. Try hold and track if clash succeeds. Repeat each shot three times with different seeds (42, 137, 801 where supported). Compare usable takes per attempt and total spend per usable second. A seed is a repeat identifier, not equivalent noise across models. Reject obscured contact, an extra limb, or identity or weapon swaps even if the average is high. Proposed first gate: at least two usable clash takes out of three with each score at least 4/5. This is a pilot, not a statistically reliable ranking.
 

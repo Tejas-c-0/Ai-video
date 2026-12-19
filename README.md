@@ -8,6 +8,7 @@ ASTRA aims to turn a short script into an editable animated sequence with consis
 
 ## Start here
 
+- [Compare hosted models and record actual costs](docs/providers.md) with the offline planner. Start with H3 and Wan 3.0 after approval.
 - [Study the two samples and four voice cues](docs/research.md) for observations, unknowns and production choices.
 - [Run the model comparison](lab/START.md) for prompts, hardware and scoring.
 - [Contribute as a developer or AI agent](AGENTS.md) for open tasks and acceptance checks.
