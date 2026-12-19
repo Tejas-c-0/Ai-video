@@ -2,7 +2,7 @@
 from pathlib import Path
 import argparse,json,subprocess,sys
 ROOT=Path(__file__).resolve().parent
-shots=json.loads((ROOT/'shots.json').read_text())
+shots=json.loads((ROOT/'shots.json').read_text(encoding='utf-8'))
 prefix=('Original hand-drawn cel animation on a rain-soaked bridge at twilight. Exactly two adults. '
         'Left: short black hair, cyan scarf, one silver sword. Right: tied white hair, ochre mantle, one gold-tipped spear. '
         'Preserve the faces, clothing and weapon ownership. No text, cuts or extra characters. ')

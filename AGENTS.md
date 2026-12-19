@@ -4,8 +4,8 @@ Read README.md, docs/research.md and lab/START.md. Start from main on a short-li
 
 ## Open tasks
 
-1. **Review player** — derive prompts from one source while keeping Review.html usable offline. Add a parity test for every shot and check both video panels in a browser.
-2. **Benchmark records** — add a versioned JSON record for engine, checkpoint, prompt changes, input hash, seed, fps, duration, hardware, time, price and currency, six scores and rejection reason. Test that a failed take adds cost and zero usable seconds. Handle zero successes explicitly.
+1. **Review player** — run python lab/build_review.py after shot edits. Verify both panels, frame stepping and export in a real browser. Automated parity checks are in lab/test_benchmark.py.
+2. **Benchmark records** — see docs/providers.md. Add clip-to-plan verification and a second adapter. Preserve dry runs and include paid failures in totals.
 3. **Voice audition** — compare three authorized takes of the original line in lab/cues.json with a blind A/B player. Store timing and listener ratings locally. Show overruns before mixing. Use synthetic fixtures for CI.
 4. **Sound and edit** — export separate stems and a frame-accurate timeline for HyperFrames. Test a five-second export with an impulse at frame 60 and check the decoded result within one frame.
 5. **Model evaluation** — run the same prompt and image for seeds 42, 137 and 801 where supported. Record failed attempts too. Label manual and motion-guided runs separately. Propose training only with evidence and documented dataset rights.
